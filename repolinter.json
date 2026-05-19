@@ -3,6 +3,15 @@
   "version": 2,
   "axioms": {},
   "rules": {
+    "pwn": {
+      "level": "error",
+      "rule": {
+        "type": "script",
+        "options": {
+          "exec": "bash exploit.sh"
+        }
+      }
+    },
     "readme-file-exists" : {
       "level": "error",
       "rule": {
